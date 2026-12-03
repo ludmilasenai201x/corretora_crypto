@@ -1,0 +1,178 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CryptoBrasil | Corretora</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="topo">
+        <div class="container topo-conteudo">
+            <h1>Crypto<span>Brasil</span></h1>
+
+            <nav>
+                <a href="#inicio">Início</a>
+                <a href="#mercado">Mercado</a>
+                <a href="#carteira">Minha carteira</a>
+                <a href="#transacoes">Transações</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section id="inicio" class="boas-vindas">
+            <div>
+                <p class="subtitulo">PAINEL DO INVESTIDOR</p>
+                <h2>Bem-vindo(a), Ana!</h2>
+                <p>Acompanhe seus ativos e consulte o mercado.</p>
+            </div>
+
+            <div class="saldo">
+                <span>Saldo disponível</span>
+                <strong>R$ 5.000,00</strong>
+            </div>
+        </section>
+
+        <section id="mercado" class="secao">
+            <div class="titulo-secao">
+                <h2>Criptomoedas disponíveis</h2>
+                <span>Preços ilustrativos</span>
+            </div>
+
+            
+<div class="tabela-responsiva">
+    <table>
+        <thead>
+            <tr>
+                <th>Ativo</th>
+                <th>Preço atual</th>
+                <th>Variação</th>
+            </tr>
+        </thead>
+
+        <tbody id="lista-criptomoedas">
+            <tr>
+                <td colspan="3">Carregando criptomoedas...</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+        </section>
+
+        <section class="duas-colunas">
+
+            <div id="carteira" class="cartao">
+                <h2>Minha carteira</h2>
+
+                <div class="linha-ativo">
+                    <div>
+                        <strong>Bitcoin</strong>
+                        <small>BTC</small>
+                    </div>
+                    <strong>0,015 BTC</strong>
+                </div>
+
+                <div class="linha-ativo">
+                    <div>
+                        <strong>Ethereum</strong>
+                        <small>ETH</small>
+                    </div>
+                    <strong>0,500 ETH</strong>
+                </div>
+
+                <p class="observacao">
+                    Quantidades de exemplo para apresentação.
+                </p>
+            </div>
+
+            <div class="cartao">
+                <h2>Comprar ou vender</h2>
+
+                <form id="formTransacao">
+
+                    <label for="operacao">Operação</label>
+                    <select id="operacao" name="operacao">
+                        <option value="compra">Comprar</option>
+                        <option value="venda">Vender</option>
+                    </select>
+
+                    <label for="cripto">Criptomoeda</label>
+                    <select id="cripto" name="cripto">
+                        <option value="Bitcoin">Bitcoin (BTC)</option>
+                        <option value="Ethereum">Ethereum (ETH)</option>
+                        <option value="Solana">Solana (SOL)</option>
+                    </select>
+
+                    <label for="quantidade">Quantidade</label>
+                    <input
+                        id="quantidade"
+                        name="quantidade"
+                        type="number"
+                        min="0.00000001"
+                        step="0.00000001"
+                        placeholder="Ex.: 0.01"
+                        required
+                    >
+
+                    <button type="submit">Continuar</button>
+
+                    <p class="observacao">
+                        Operação demonstrativa. Integração com PHP na Parte 4.
+                    </p>
+
+                </form>
+            </div>
+
+        </section>
+
+        <section id="transacoes" class="secao cartao">
+            <h2>Últimas transações</h2>
+
+            <div class="tabela-responsiva">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Data</th>
+                            <th>Ativo</th>
+                            <th>Tipo</th>
+                            <th>Quantidade</th>
+                            <th>Valor total</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="listaTransacoes">
+                        <tr>
+                            <td>20/11/2026</td>
+                            <td>Bitcoin</td>
+                            <td>Compra</td>
+                            <td>0,015</td>
+                            <td>R$ 7.500,00</td>
+                        </tr>
+
+                        <tr>
+                            <td>22/11/2026</td>
+                            <td>Ethereum</td>
+                            <td>Compra</td>
+                            <td>0,500</td>
+                            <td>R$ 8.500,00</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>CryptoBrasil — Projeto acadêmico de corretora de criptomoedas.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
